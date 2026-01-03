@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A professional portfolio built with only HTML and CSS">
+    <title>Tristan Bayot.dev</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Inter --><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+   
+</head>
+<body>
+
+    <div class="ambient-light">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">Tristan Bayot<span>.dev</span></a>
+            
+            <input type="checkbox" id="nav-toggle" aria-label="Toggle Navigation">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#hero" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Stack</a></li>
+                    <li><a href="#hobbies" class="nav-link">Hobbies</a></li>
+                    <li><a href="#contact" class="btn">Let's Talk</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero fade-in-up">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Crafting Digital <br> <span style="color: var(--primary)">Perfection</span></h1>
+                    <p class="fade-in-up delay-1">
+                        I am Tristan, a proud gay individual from Kagaw Elite, driven by self-expression, creativity, and ambition. I embrace my identity fully and use it as a source of strength and inspiration as I grow personally and professionally.
+                    </p>
+                    <div class="hero-btns fade-in-up delay-2">
+                        <a href="#hobbies" class="btn">My Interests</a>
+                        <a href="https://web.facebook.com/oreolific" target="_blank" class="btn btn-outline">Facebook</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper fade-in-up delay-3">
+                    <img src="Capture.JPG" alt="Brian Avatar" class="avatar">
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="card about-card fade-in-up">
+                        <h3>My Mission</h3>
+                        <p style="color: var(--text-muted); line-height: 1.8;">
+                            My name is Tristan. I am an openly gay creative from Kagaw Elite, passionate about growth, individuality, and breaking norms. My identity shapes my perspective and fuels my drive to stand out and succeed.
+                        </p>
+                    </div>
+                    <div class="card about-card fade-in-up delay-1">
+                        <h3>Soft Skills</h3>
+                        <p style="color: var(--text-muted); margin-bottom: 1.5rem;">
+                            Beyond technical expertise, I bring a collaborative spirit and emotional intelligence to every team I join.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Problem Solving</span>
+                            <span class="tech-tag">Adaptability</span>
+                            <span class="tech-tag">Communication</span>
+                            <span class="tech-tag">Teamwork</span>
+                            <span class="tech-tag">Time Management</span>
+                            <span class="tech-tag">Empathy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="container">
+                <h2 class="section-title">Tech Stack</h2>
+                <div class="skills-grid">
+                    <div class="skill-group card" style="padding: 2rem;">
+                        <h3>Frontend</h3>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>HTML5</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="--w: 75%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>CSS</span>
+                                <span>60%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="--w: 60%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>PHP</span>
+                                <span>45%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="--w: 45%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-group card" style="padding: 2rem;">
+                        <h3>Design & Tools</h3>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Figma / UI Design</span>
+                                <span>68</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="--w: 68%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Canva</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="--w: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="hobbies">
+            <div class="container">
+                <h2 class="section-title">My Hobbies</h2>
+                <div class="projects-grid">
+                    <article class="card project-card fade-in-up">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=800&auto=format&fit=crop" onerror="this.onerror=null;this.src='https://placehold.co/800x200/0d0d0d/a1a1aa?text=Gaming';" alt="Gaming Setup">
+                        </div>
+                        <div class="project-content">
+                            <h3>Gaming</h3>
+                            <p>Engaging in competitive and narrative gaming hones my strategic thinking, rapid problem-solving, and reaction time under pressure.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Strategy</span>
+                                <span class="tech-tag">Team Play</span>
+                                <span class="tech-tag">Rapid Iteration</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="card project-card fade-in-up delay-1">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1608245449230-4ac19066d2d0?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" onerror="this.onerror=null;this.src='https://placehold.co/800x200/0d0d0d/a1a1aa?text=Basketball';" alt="Basketball Court">
+                        </div>
+                        <div class="project-content">
+                            <h3>Basketball</h3>
+                            <p>Playing basketball builds discipline, strategic teamwork, and requires quick, decisive action under time constraints, mirroring agile development.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Discipline</span>
+                                <span class="tech-tag">Teamwork</span>
+                                <span class="tech-tag">Agility</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="card project-card fade-in-up delay-2">
+                        <div class="project-image">
+                            <img src="https://plus.unsplash.com/premium_photo-1676648534973-dd205cb63d99?q=80&w=1075&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" onerror="this.onerror=null;this.src='https://placehold.co/800x200/0d0d0d/a1a1aa?text=Road+Trip';" alt="Car on open road">
+                        </div>
+                        <div class="project-content">
+                            <h3>Road Trips</h3>
+                            <p>Road trips symbolize planning, navigation, and adapting to unexpected detours—essential skills for project management and debugging.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Planning</span>
+                                <span class="tech-tag">Adaptability</span>
+                                <span class="tech-tag">Navigation</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container contact-container">
+                <h2 class="section-title">Get In Touch</h2>
+                
+                <form class="contact-form card" onsubmit="event.preventDefault(); alert('Message Sent! (Note: This is a placeholder, a real form requires a backend)');">
+                    <p style="color: var(--text-muted); text-align: center; margin-bottom: 2rem;">
+                        Have a project idea or just want to say hi? Send me a message, and I'll get back to you as soon as possible.
+                    </p>
+                    <div class="input-group">
+                        <input type="text" id="name" name="name" class="input-field" required>
+                        <label for="name" class="input-label">Your Name</label>
+                    </div>
+                    
+                    <div class="input-group">
+                        <input type="email" id="email" name="email" class="input-field" required>
+                        <label for="email" class="input-label">Your Email</label>
+                    </div>
+                    
+                    <div class="input-group">
+                        <textarea id="message" name="message" class="input-field" required></textarea>
+                        <label for="message" class="input-label">Your Message</label>
+                    </div>
+                    
+                    <button type="submit" class="btn" style="width: 100%; margin-top: 1rem;">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="fade-in-up">
+        <div class="container">
+            <div class="social-row">
+            </div>
+            <p class="copyright">&copy; 2025 Tristan Bayot. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
